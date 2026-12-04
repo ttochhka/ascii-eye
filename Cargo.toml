@@ -1,0 +1,13 @@
+[package]
+name = "ascii-eye"
+version = "0.1.0"
+edition = "2021"
+description = "Procedural red ASCII eye with smooth terminal mouse tracking"
+license = "MIT"
+
+[dependencies]
+crossterm = "0.28"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

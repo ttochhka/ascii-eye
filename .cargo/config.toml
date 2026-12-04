@@ -1,0 +1,3 @@
+# This machine has no system cc; use the installed user-local C toolchain.
+[target.x86_64-unknown-linux-gnu]
+linker = "scripts/zig-cc.sh"
